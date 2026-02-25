@@ -1,0 +1,10 @@
+services:
+  node-exporter:
+    build:
+      context: .   # Thư mục chứa Dockerfile
+      dockerfile: Dockerfile
+    container_name: node-exporter
+    ports:
+      - "9100:9100"
+    restart: unless-stopped
+
